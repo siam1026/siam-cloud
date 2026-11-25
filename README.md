@@ -112,9 +112,9 @@ com.siam
 >
 > 【商家后台网页版】：http://spa.show.siamit.cn/shop
 >
-> 【各端小程序/App/H5演示版、演示账号】：[点击获取](https://gitee.com/siam1026/siam-cloud/raw/master/doc/images/wechat/公众号_演示账号.png)
+> 【各端小程序/App/H5演示版、演示账号】：[点击获取](https://github.com/siam1026/siam-cloud/raw/master/doc/images/wechat/公众号_演示账号.png)
  
- 
+
 ## 项目地址
 
 目前项目托管在 **Gitee** 和 **Github** 平台上中，欢迎大家 **Star** 和 **Fork** 支持~
